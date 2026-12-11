@@ -2,7 +2,7 @@
 
 I'm a developer focused on **Android application development**, **software engineering**, and **Android platform customization**. I enjoy working across the stack: from user-facing applications to the lower-level services and frameworks that power Android devices.
 
-My work includes investigating complex platform issues, debugging vendor integrations, exploring reverse engineering, and creating practical tools and automation. I use **Claude Code** and **OpenAI Codex** as professional coding assistants for research, implementation, code review, debugging, and iterative problem-solving — while keeping engineering decisions and validation grounded in the actual code and system behavior.
+My work includes investigating complex platform issues, debugging vendor integrations, exploring reverse engineering, and creating practical tools and automation.
 
 ## Areas of Focus
 
