@@ -22,15 +22,7 @@ My work includes investigating complex platform issues, debugging vendor integra
 
 **Development Workflow:** Git · GitHub · Claude Code · OpenAI Codex · Linux · VS Code
 
-## What I'm Exploring
 
-- Better Android application and system-level development workflows.
-- Debugging and compatibility challenges in custom Android ROMs.
-- Reliable automation and AI-assisted software engineering practices.
-- Building useful software projects with clean, maintainable code.
-
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=nischay12089&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="nischay12089's GitHub Streak" width="49%" />
 </p>
