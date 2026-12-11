@@ -47,9 +47,6 @@ I use **Claude Code** and **OpenAI Codex** as part of my day-to-day engineering 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=nischay12089&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="nischay12089's GitHub Streak" width="49%" />
 </p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=nischay12089&amp;theme=nightowl&amp;no-frame=true&amp;no-bg=true&amp;margin-w=4&amp;cache_seconds=86400" alt="Nischay Tamhankar 's GitHub Trophies" />
-</p>
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
 </div>
